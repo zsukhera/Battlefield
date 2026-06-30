@@ -1,0 +1,116 @@
+============================================================
+STOCHASTIC BATTLEFIELD GAME - RESULTS
+============================================================
+
+Board Size: 8x8
+Max Rounds: 3
+Total Moves Played: 9
+
+------------------------------------------------------------
+AGENT CONFIGURATIONS
+------------------------------------------------------------
+Agent A: Expert
+  Max Search Depth: 2
+  Starting Position: (0, 0)
+  Transposition Table: Yes
+Agent B: Intermediate
+  Max Search Depth: 2
+  Starting Position: (7, 0)
+  Transposition Table: No
+Agent C: Novice
+  Max Search Depth: 2
+  Starting Position: (3, 7)
+  Transposition Table: No
+
+------------------------------------------------------------
+PER-MOVE NODE REPORTS
+------------------------------------------------------------
+
+Move 1 | Agent A (Expert) | Action: Move (0,1)
+  Expectiminimax nodes explored : 30
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : 13.50
+
+Move 2 | Agent B (Intermediate) | Action: Move (6,0)
+  Expectiminimax nodes explored : 40
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : 4.00
+
+Move 3 | Agent C (Novice) | Action: Move (2,7)
+  Expectiminimax nodes explored : 42
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : -0.50
+
+Move 4 | Agent A (Expert) | Action: Move (0,2)
+  Expectiminimax nodes explored : 50
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : 22.50
+
+Move 5 | Agent B (Intermediate) | Action: Move (5,0)
+  Expectiminimax nodes explored : 56
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : 6.00
+
+Move 6 | Agent C (Novice) | Action: Move (1,7)
+  Expectiminimax nodes explored : 49
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : -0.50
+
+Move 7 | Agent A (Expert) | Action: Move (1,2)
+  Expectiminimax nodes explored : 76
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : 19.50
+
+Move 8 | Agent B (Intermediate) | Action: Move (4,0)
+  Expectiminimax nodes explored : 224
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : 8.00
+
+Move 9 | Agent C (Novice) | Action: Move (1,6)
+  Expectiminimax nodes explored : 105
+  Nodes pruned (Alpha-Beta) : 0 (0.0%)
+  Chosen action value (utility) : -0.50
+
+============================================================
+FINAL SCORES
+============================================================
+Agent A (Expert): 4 points [Active]
+  Energy Remaining: 17
+  Units Remaining: 2
+  Cells Owned: 4
+Agent B (Intermediate): 4 points [Active]
+  Energy Remaining: 17
+  Units Remaining: 2
+  Cells Owned: 4
+Agent C (Novice): 4 points [Active]
+  Energy Remaining: 17
+  Units Remaining: 2
+  Cells Owned: 4
+
+------------------------------------------------------------
+WINNER
+------------------------------------------------------------
+Winner: Agent A (Expert)
+Winning Score: 4
+
+============================================================
+SUMMARY STATISTICS
+============================================================
+Agent      Total Nodes     Total Pruned    Pruning Eff.   
+------------------------------------------------------------
+A (E):  156            0              0.0           %
+B (I):  320            0              0.0           %
+C (N):  196            0              0.0           %
+
+------------------------------------------------------------
+TRANSPOSITION TABLE STATS - Agent A (Expert)
+------------------------------------------------------------
+Total Lookups: 156
+Cache Hits: 37
+Cache Misses: 119
+Hit Rate: 23.7%
+Table Size: 119 entries
+
+============================================================
+Game completed successfully
+Total rounds played: 4
